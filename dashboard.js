@@ -1,1 +1,1 @@
-console.log('dashboard skeleton');
+console.log('WIP - dashboard in progress');
